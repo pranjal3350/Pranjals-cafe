@@ -1,0 +1,380 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pranjal's Cafe</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html>
+<head>
+    <title>Pranjal's Cafe</title>
+
+    <style>
+        html{
+            scroll-behavior: smooth;
+        }
+
+             
+    
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff3e0;
+        }
+        .navbar{
+            background-color: #e5b6ae;
+            padding:15px 40px;
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo{
+            color: white;
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        .nav-links a{
+         color: white;
+         text-decoration: none;
+         margin-left: 25px;
+         font-size: 15px;
+        }
+        .nav-links a:hover{
+            color: #e2ceb0;
+            transition: 0.3s;
+        }
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background-color: #5d4037;
+            color: white;
+            background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("{% static 'images/caffee image2.avif' %}");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 22px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background-color: #ff9800;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+        .btn:hover{
+            background-color: #e68900;
+            transform :scale(1.05);
+        }
+
+        .menu-section {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #fff8f0;
+}
+
+.menu-section h2 {
+    font-size: 38px;
+    color: #3e2723;
+    margin-bottom: 40px;
+}
+
+.menu-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card:hover{
+     transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.card {
+    background-color: white;
+    width: 220px;
+    padding: 25px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.card h3 {
+    color: #5d4037;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.price {
+    color: #ff9800;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.about-section {
+    padding: 70px 20px;
+    background-color: #fff3e0;
+    text-align: center;
+}
+
+ .about-section h2 {
+    font-size: 38px;
+    color: #3e2723;
+    margin-bottom: 20px;
+}
+
+  .about-section p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #444;
+}
+.contact-section {
+    padding: 70px 20px;
+    background-color: #3e2723;
+    color: white;
+    text-align: center;
+}
+
+.contact-section h2 {
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.contact-box {
+    font-size: 18px;
+    line-height: 2;
+}
+
+.contact-box span {
+    color: #ff9800;
+    font-weight: bold;
+}
+.footer{
+    background-color: #2b1b17;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    font-size: 16px;
+}
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+
+    .logo {
+        margin-bottom: 15px;
+        font-size: 24px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links a {
+        margin: 8px 12px;
+        font-size: 16px;
+    }
+
+    .hero {
+        padding: 90px 15px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .menu-section h2,
+    .about-section h2,
+    .contact-section h2 {
+        font-size: 30px;
+    }
+
+    .card {
+        width: 85%;
+    }
+
+    .about-section p {
+        font-size: 16px;
+    }
+
+    .contact-box {
+        font-size: 16px;
+    }
+}
+.slider-section {
+    padding: 60px 20px;
+    background-color: #fff8f0;
+    text-align: center;
+}
+
+.slider-section h2 {
+    font-size: 38px;
+    color: #3e2723;
+    margin-bottom: 30px;
+}
+
+.fade-slider {
+    width: 90%;
+    height: 420px;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+.slide-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    left: 0;
+    top: 0;
+    opacity: 0;
+    animation: fadeSlide 12s infinite;
+}
+
+.img1 {
+    animation-delay: 0s;
+}
+
+.img2 {
+    animation-delay: 4s;
+}
+
+.img3 {
+    animation-delay: 8s;
+}
+
+@keyframes fadeSlide {
+    0% {
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    30% {
+        opacity: 1;
+    }
+
+    40% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+  
+    </style>
+</head>
+<body>
+
+     <div class="navbar">
+        <div class="logo">Pranjal's Cafe 🍵</div>
+       
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="/menu/">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+
+
+    <div class="hero">
+        <div class="hero" id="home"></div>
+        <h1>Welcome to Pranjal's Cafe</h1>
+        <p>Fresh food, hot coffee and happiness served here.</p>
+        <a href="/menu/" class="btn">View Menu</a>
+    </div>
+
+   <div class="slider-section">
+    <h2>Our Cafe Moments</h2>
+
+    <div class="fade-slider">
+        <img src="{% static 'images/images 1.jpg' %}" alt="Cafe image 1" class="slide-img img1">
+        <img src="{% static 'images/images 2.jpg' %}" alt="Cafe image 2" class="slide-img img2">
+        <img src="{% static 'images/images 3.jpg' %}" alt="Cafe image 3" class="slide-img img3">
+    </div>
+</div>
+
+    <div class="menu-section" id="menu">
+        
+        <h2>Our Special menu</h2>
+
+        <div class="menu-cards">
+    {% for item in menu_items %}
+        <div class="card">
+            <h3>{{ item.name }}</h3>
+            <p>{{ item.description }}</p>
+            <div class="price">₹{{ item.price }}</div>
+        </div>
+    {% endfor %}
+</div>
+             
+
+    <div class="about-section" id="about">
+    <h2>About Pranjal's cafe</h2>
+    <p>
+        Pranjal's Cafe is a cozy place where you can enjoy fresh coffee,
+        delicious snacks, tasty pizzas, and peaceful moments with your friends.
+        We believe in serving happiness with every cup and every bite.
+    </p>
+  </div>
+
+  <div class="contact-section" id="contact">
+    <h2>Contact Us</h2>
+
+    <div class="contact-box">
+        <p><span>Phone:</span> +91 9399 XXXX</p>
+        <p><span>Email:</span> pranjalscafe@gmail.com</p>
+        <p><span>Address:</span> Satna, Madhya Pradesh</p>
+        <p><span>Opening Time:</span> 9:00 AM - 10:00 PM</p>
+    </div>
+</div>
+
+<div class="footer">
+    <p>&copy; Pranjal's Cafe all right reserved</p>
+</div>
+</body>
+</html>
+    
+</body>
+</html>
