@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Checkout - Pranjal's Cafe</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+        }
+
+        .navbar {
+            background-color: #3e2723;
+            padding: 18px 40px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 18px;
+        }
+
+        .checkout-section {
+            min-height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        .checkout-card {
+            background-color: white;
+            width: 420px;
+            padding: 35px;
+            border-radius: 16px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.20);
+            text-align: center;
+        }
+
+        .checkout-card h1 {
+            color: #3e2723;
+            margin-bottom: 25px;
+        }
+
+        .checkout-card h2 {
+            color: #5d4037;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .checkout-card p {
+            color: #444;
+            font-size: 17px;
+            line-height: 1.5;
+        }
+
+        .price {
+            font-size: 26px;
+            color: #ff9800;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        .pay-btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: #ff9800;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .pay-btn:hover {
+            background-color: #e68900;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="logo">☕ Pranjal's Cafe</div>
+
+        <div>
+            <a href="/">Home</a>
+            <a href="/menu/">Menu</a>
+        </div>
+    </div>
+
+    <div class="checkout-section">
+        <div class="checkout-card">
+            <h1>Checkout</h1>
+
+            <h2>{{ item.name }}</h2>
+            <p>{{ item.description }}</p>
+            <div class="price">₹{{ item.price }}</div>
+
+            <a href="#" class="pay-btn">Proceed to Payment</a>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -22,4 +22,5 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('', views.home, name='home'),
      path('menu/', views.menu, name='menu'),
+    path('checkout/<int:item_id>/', views.checkout, name='checkout'),
 ]
